@@ -9,7 +9,7 @@ icon: "✳"
 accent: "purple"
 takeaway: "AI 治理的核心不只是模型準不準，而是整個使用流程是否可管理、可追溯、可問責。"
 questions: ["為什麼即使模型準確率高，仍可能需要人工覆核？", "如何替 AI 系統設計事故回報方式？"]
-sources: [{"label": "金融監督管理委員會", "url": "https://www.fsc.gov.tw/"}, {"label": "NIST AI Risk Management Framework", "url": "https://www.nist.gov/itl/ai-risk-management-framework"}]
+sources: [{"label": "National Institute of Standards and Technology｜AI RMF Core", "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"}]
 related: ["risk-matrix", "insurance-basics", "operational-risk"]
 ---
 

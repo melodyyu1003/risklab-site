@@ -16,12 +16,8 @@ window.RISK_ARTICLES = [
     ],
     "sources": [
       {
-        "label": "金融監督管理委員會",
-        "url": "https://www.fsc.gov.tw/"
-      },
-      {
-        "label": "NIST AI Risk Management Framework",
-        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        "label": "National Institute of Standards and Technology｜AI RMF Core",
+        "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
       }
     ],
     "related": [
@@ -75,8 +71,8 @@ window.RISK_ARTICLES = [
     ],
     "sources": [
       {
-        "label": "Basel Committee on Banking Supervision（BIS）",
-        "url": "https://www.bis.org/bcbs/"
+        "label": "Basel Committee on Banking Supervision (BIS)｜Credit risk: internal ratings based approach",
+        "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/cri/30"
       }
     ],
     "related": [
@@ -128,8 +124,8 @@ window.RISK_ARTICLES = [
     ],
     "sources": [
       {
-        "label": "金融監督管理委員會",
-        "url": "https://www.fsc.gov.tw/"
+        "label": "Insurance Information Institute｜Insurance 101",
+        "url": "https://www.iii.org/article/insurance-101"
       }
     ],
     "related": [
@@ -182,12 +178,8 @@ window.RISK_ARTICLES = [
     ],
     "sources": [
       {
-        "label": "BIS：Operational Risk 定義與管理（ORR10）",
+        "label": "Basel Committee on Banking Supervision (BIS)｜Operational Risk / ORR10",
         "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/10"
-      },
-      {
-        "label": "ISO 31000 風險管理指引概覽",
-        "url": "https://www.iso.org/standard/31000"
       }
     ],
     "related": [
@@ -252,8 +244,8 @@ window.RISK_ARTICLES = [
     ],
     "sources": [
       {
-        "label": "ISO 31000 風險管理標準概覽（ISO）",
-        "url": "https://www.iso.org/iso-31000-risk-management.html"
+        "label": "International Organization for Standardization｜ISO 31000:2018",
+        "url": "https://www.iso.org/standard/31000"
       }
     ],
     "related": [

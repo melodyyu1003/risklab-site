@@ -9,7 +9,7 @@ icon: "▤"
 accent: "blue"
 takeaway: "作業風險不只來自個人失誤，也可能源於流程、系統和外部事件；改善方法須與原因相對應。"
 questions: ["活動報到資料遺失，是流程風險還是系統風險？", "若備用報到機制失效，籌備團隊還能採取哪些措施？"]
-sources: [{"label":"BIS：Operational Risk 定義與管理（ORR10）","url":"https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/10"},{"label":"ISO 31000 風險管理指引概覽","url":"https://www.iso.org/standard/31000"}]
+sources: [{"label": "Basel Committee on Banking Supervision (BIS)｜Operational Risk / ORR10", "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/10"}]
 related: ["risk-matrix", "ai-governance"]
 ---
 

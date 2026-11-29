@@ -120,3 +120,15 @@ related: ["risk-matrix"]
 - 新增簡報頁面時：先定義「一句核心訊息 + 2～3 個要點」，寫入 `assets/slides.js` 的 `deck` 陣列；需讓 `#slide-N`、上一頁／下一頁、頁數與鍵盤操作正常；新增的知識主題應盡量引用 Wiki slug，而不是另存一份獨立內容。
 - 禁止直接複製課堂教師的 Logo 或人物圖片；本網站僅參考「投影片式互動網頁」的布局特徵，使用原創 RiskLab 內容。
 - 驗收：首頁十張投影片可翻閱；「閱讀這篇文章」連結有效；`library.html` 搜尋及分類有效；所有 slug 和網站內部連結有效。
+
+
+## 9. 本週作業：由 LLM Wiki 產生教學簡報（2026-11-29）
+
+1. 先討論主題、受眾及教學順序；主題為「大學生也能懂的風險管理」，初學者閱讀。
+2. Ingest 時保留來源 URL、摘要、限制及更新日期於 `raw/ingest-2026-11-29/`，不能假冒來源全文。
+3. 更新 `wiki/concepts/*.md` 的概念與來源，並同步更新 `wiki/index.md` 和 append-only `wiki/log.md`。
+4. **提前檢查**：每個將進簡報的 Wiki 頁須有可解析 frontmatter、至少一個 https 來源、可查的關聯；任何未確認主張先擱置。
+5. 依序執行 `python scripts/build.py`、`python scripts/build_lesson.py`、`python scripts/check_lesson.py`。只改 Wiki，不直接改 `lesson.html` 的概念內容。
+6. `lesson.html` 是靜態教學簡報產生檔，內含資料來源、互動提問與 Wiki 文章路徑。
+7. 迴圈為：Ingest → 更新 Wiki → Preflight source check（失敗回到 Wiki）→ 生成簡報 → 教學檢查（失敗回到 Wiki 整理）→ 發布 → 回饋後再更新 Wiki。
+8. 每次執行保留 `reports/check-report.md`（程式檢查）與 `reports/reflection.md`（問題與 workflow 修改）。

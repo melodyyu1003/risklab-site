@@ -9,7 +9,7 @@ icon: "▦"
 accent: "mint"
 takeaway: "風險矩陣是一種溝通與排序工具，不代表能精準計算損失。"
 questions: ["發生可能性與影響程度有何不同？", "如果兩項風險得到相同分數，你會如何決定優先順序？"]
-sources: [{"label": "ISO 31000 風險管理標準概覽（ISO）", "url": "https://www.iso.org/iso-31000-risk-management.html"}]
+sources: [{"label": "International Organization for Standardization｜ISO 31000:2018", "url": "https://www.iso.org/standard/31000"}]
 related: ["insurance-basics", "basel-credit-risk", "operational-risk"]
 ---
 

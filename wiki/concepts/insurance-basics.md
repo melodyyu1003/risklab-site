@@ -9,7 +9,7 @@ icon: "◈"
 accent: "blue"
 takeaway: "保險不是讓事故消失，而是透過契約與風險分攤降低個別損失的不確定性。"
 questions: ["為什麼保險不能消除事故發生的可能性？", "選擇保險時只看保費是否足夠？"]
-sources: [{"label": "金融監督管理委員會", "url": "https://www.fsc.gov.tw/"}]
+sources: [{"label": "Insurance Information Institute｜Insurance 101", "url": "https://www.iii.org/article/insurance-101"}]
 related: ["risk-matrix", "basel-credit-risk"]
 ---
 

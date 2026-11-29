@@ -9,7 +9,7 @@ icon: "◎"
 accent: "amber"
 takeaway: "PD、LGD、EAD 分別描述違約可能性、違約後損失比例與違約時暴險金額。"
 questions: ["PD 很低就代表損失一定小嗎？", "為什麼 EAD 未必等於最初核准額度？"]
-sources: [{"label": "Basel Committee on Banking Supervision（BIS）", "url": "https://www.bis.org/bcbs/"}]
+sources: [{"label": "Basel Committee on Banking Supervision (BIS)｜Credit risk: internal ratings based approach", "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/cri/30"}]
 related: ["risk-matrix", "insurance-basics"]
 ---
 
